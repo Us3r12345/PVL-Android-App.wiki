@@ -1,5 +1,3 @@
-# OpenCV
-
 ## Nutzliche Links
 ### Links von OpenCV
 <a href="http://docs.opencv.org/doc/tutorials/introduction/android_binary_package/android_dev_intro.html#android-dev-intro" title="Introduction into Android Development">Introduction into Android Development</a><br>
